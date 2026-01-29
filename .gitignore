@@ -1,0 +1,52 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data and large files (Quant projects)
+data/
+my_quant_data/
+tushare_data/
+*.h5
+*.parquet
+*.csv
+*.pkl
+*.zip
+
+# Model outputs and experiments
+best_models/
+FactorVAE/best_models/
+FactorVAE/materialized_dataset/
+FactorVAE/results/
+FactorVAE/test/
+wandb/
+logs/
+
+# IDE
+.vscode/
+.idea/
+.history/
+.temp/
+
+# Scripts & Workspace Metadata
+full_project_context.txt
+gitignore.md
+project_to_prompt.py
+
+# Directories
+index_component/
+factor_generator/
+FactorVAE/strategy_results_cluster/
+strategy/
+utils/
